@@ -20,22 +20,30 @@ Se a - b for zero, a ordem não muda.
 let sortedArray = array.sort((a, b) => a - b);
 
 
-Manipulação do DOM
+# Manipulação do DOM
 document.querySelector: Retorna o primeiro elemento dentro do documento que corresponde ao seletor especificado
+
 document.createElement: Cria um novo elemento HTML especificado pelo seu tagName.
    let newElement = document.createElement('div');
+
 element.addEventListener: Anexa um manipulador de eventos a um elemento.
- element.addEventListener('click', function() {
-    console.log('Element clicked');
-});
+
 
 AJAX
+
 var xhr = new XMLHttpRequest();
+
 xhr.open("GET", "https://example.com/api");
+
 xhr.send();
+
 xhr.onreadystatechange = function() {
+
     if (xhr.readyState === 4 && xhr.status === 200) {
+
         var data = JSON.parse(xhr.responseText);
+
         console.log(data);
+
     }
 };
