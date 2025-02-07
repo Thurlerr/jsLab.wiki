@@ -19,6 +19,11 @@ Se a - b for positivo, b vem antes de a.
 Se a - b for zero, a ordem não muda.
 let sortedArray = array.sort((a, b) => a - b);
 
+push
+
+shift
+
+unshift
 
 # Manipulação do DOM
 document.querySelector: Retorna o primeiro elemento dentro do documento que corresponde ao seletor especificado
